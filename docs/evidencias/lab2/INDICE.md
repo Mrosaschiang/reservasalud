@@ -13,3 +13,4 @@
 | E6 | 37 pruebas de caracterizacion superadas | [E6_20261215T202308Z.txt](E6_20261215T202308Z.txt) | `58753c5` | https://github.com/Mrosaschiang/reservasalud/pull/9 |
 | E7a | Prueba de regresion SQL antes de corregir | [E7a_20261215T202543Z.txt](E7a_20261215T202543Z.txt) | `c53a370` | https://github.com/Mrosaschiang/reservasalud/pull/10 |
 | E7b | Regresion SQL corregida: 38 pruebas superadas | [E7b_20261215T202815Z.txt](E7b_20261215T202815Z.txt) | `fc0e127` | https://github.com/Mrosaschiang/reservasalud/pull/10 |
+| E8 | Revision estructural mediante IA | [E8_revision-ia.md](E8_revision-ia.md) | `7439ee8` | |

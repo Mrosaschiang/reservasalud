@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencia-e15 · commit=04883dd · hora=2026-12-15T22:17:45Z
+== QUÉ DEMUESTRA: Release v1.0.0 con notas y paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/Mrosaschiang/reservasalud/releases/assets/887411104","contentType":"application/x-gtar","createdAt":"2026-12-15T22:17:44Z","downloadCount":0,"id":"RA_kwDOWUzbyc405NGg","label":"","name":"evidencias-lab2-E056.tar.gz","size":11813,"state":"uploaded","updatedAt":"2026-12-15T22:17:45Z","url":"https://github.com/Mrosaschiang/reservasalud/releases/download/v1.0.0/evidencias-lab2-E056.tar.gz"},{"apiUrl":"https://api.github.com/repos/Mrosaschiang/reservasalud/releases/assets/887411105","contentType":"application/octet-stream","createdAt":"2026-12-15T22:17:44Z","downloadCount":0,"id":"RA_kwDOWUzbyc405NGh","label":"","name":"evidencias-lab2-E056.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-15T22:17:45Z","url":"https://github.com/Mrosaschiang/reservasalud/releases/download/v1.0.0/evidencias-lab2-E056.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/Mrosaschiang/reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0

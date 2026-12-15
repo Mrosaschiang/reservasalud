@@ -1,0 +1,10 @@
+rules:
+  - id: sql-construida-con-cadenas
+    languages: [python]
+    severity: ERROR
+    message: Utilizar consultas SQL parametrizadas con valores separados.
+    metadata:
+      cwe: "CWE-89"
+    patterns:
+      - pattern: sqlalchemy.text($CONSULTA, ...)
+      - pattern-not: sqlalchemy.text("...", ...)

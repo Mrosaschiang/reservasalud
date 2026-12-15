@@ -19,3 +19,4 @@
 | E10b | Pruebas unitarias sin contenedores de ReservaSalud | [E10b_20261215T210503Z.txt](E10b_20261215T210503Z.txt) | `33b34fb` |  |
 | E11a | Prueba de fuego de los contratos de arquitectura | [E11a_20261215T210723Z.txt](E11a_20261215T210723Z.txt) | `e13458f` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T210723Z.txt](E11b_20261215T210723Z.txt) | `e13458f` |  |
+| E13a | G1 bloquea dependencias vulnerables mediante Trivy | [E13a_20261215T212616Z.txt](E13a_20261215T212616Z.txt) | `464ea23` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563 |

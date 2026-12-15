@@ -1,0 +1,16 @@
+== EVIDENCIA E13a · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=ci/gates-g0-g2 · commit=464ea23 · hora=2026-12-15T21:26:16Z
+== QUÉ DEMUESTRA: G1 bloquea dependencias vulnerables mediante Trivy
+== ORDEN: bash -c gh run view 49650840563 --log-failed | grep -E 'CVE-|Total:|python-multipart'; gh pr checks
+
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T21:23:54.9729828Z Total: 4 (HIGH: 4, CRITICAL: 0)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T21:23:54.9734378Z │ python-multipart │ CVE-2024-53981 │ HIGH     │ fixed  │ 0.0.17            │ 0.0.18        │ python-multipart: python-multipart has a DoS via deformation │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T21:23:54.9737679Z │                  │ CVE-2026-24486 │          │        │                   │ 0.0.22        │ python-multipart: Python-Multipart: Arbitrary file write via │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T21:23:54.9741213Z │                  │ CVE-2026-42561 │          │        │                   │ 0.0.27        │ python-multipart: python-multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-15T21:23:54.9744500Z │                  │ CVE-2026-53539 │          │        │                   │ 0.0.30        │ python-multipart: Python-Multipart: Denial of Service via    │
+G1 · SCA (Trivy)	fail	19s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563/job/152922871807	
+G1 · Build, estilo, arquitectura y pruebas	pass	38s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563/job/152922871711	
+G1 · SAST (Semgrep)	pass	26s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563/job/152922871213	
+G2 · SonarQube Cloud (Sonar way)	pass	1m10s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563/job/152923361890	
+SonarCloud Code Analysis	pass	47s	https://sonarcloud.io/dashboard?id=Mrosaschiang_reservasalud&pullRequest=15	
+
+== CÓDIGO DE SALIDA: 1

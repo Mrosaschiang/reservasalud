@@ -26,3 +26,4 @@
 | E14a | G1 bloquea el PR mediante Semgrep | [E14a_20261215T215336Z.txt](E14a_20261215T215336Z.txt) | `8bd3e7c` | https://github.com/Mrosaschiang/reservasalud/pull/16 |
 | E14b | G3 impide fusionar sin aprobacion | [E14b_20261215T220633Z.txt](E14b_20261215T220633Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
 | E14c | Revision obligatoria activa | [E14c_20261215T220634Z.txt](E14c_20261215T220634Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
+| E4 | Recuperacion retrospectiva del historial de SonarQube Cloud | [E4_20261215T220852Z.txt](E4_20261215T220852Z.txt) | `d5331b8` |  |

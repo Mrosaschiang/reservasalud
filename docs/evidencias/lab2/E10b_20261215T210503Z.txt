@@ -1,0 +1,30 @@
+== EVIDENCIA E10b · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=test/unitarias-dobles · commit=33b34fb · hora=2026-12-15T21:05:03Z
+== QUÉ DEMUESTRA: Pruebas unitarias sin contenedores de ReservaSalud
+== ORDEN: bash -c docker compose ps --status running; pytest -m "not caracterizacion" -v
+
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/mateo/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/mateo/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.15.1, cov-7.1.0, anyio-4.16.0
+collecting ... collected 50 items / 38 deselected / 12 selected
+
+tests/unit/test_api.py::test_traduccion_404 PASSED                       [  8%]
+tests/unit/test_api.py::test_traduccion_422 PASSED                       [ 16%]
+tests/unit/test_casos_de_uso.py::test_reservar_y_notificar PASSED        [ 25%]
+tests/unit/test_casos_de_uso.py::test_segundo_profesional PASSED         [ 33%]
+tests/unit/test_casos_de_uso.py::test_sin_disponibilidad PASSED          [ 41%]
+tests/unit/test_casos_de_uso.py::test_datos_invalidos PASSED             [ 50%]
+tests/unit/test_casos_de_uso.py::test_cancelar_inexistente PASSED        [ 58%]
+tests/unit/test_casos_de_uso.py::test_cancelar_pasada PASSED             [ 66%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion[1441-True] PASSED [ 75%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion[1440-True] PASSED [ 83%]
+tests/unit/test_casos_de_uso.py::test_limite_cancelacion[1439-False] PASSED [ 91%]
+tests/unit/test_casos_de_uso.py::test_historial_normalizado PASSED       [100%]
+
+====================== 12 passed, 38 deselected in 0.36s =======================
+
+== CÓDIGO DE SALIDA: 0

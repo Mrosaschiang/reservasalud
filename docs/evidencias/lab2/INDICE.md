@@ -1,7 +1,12 @@
 # Índice de evidencias · Lab 2 · E056
 
-| ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
+| ID | Qué demuestra | Archivo | Commit | Enlace |
 |---|---|---|---|---|
-| E1 | Versiones del equipo | [E1_20261215T185809Z.txt](E1_20261215T185809Z.txt) | `be9a82e` |  |
-| E2 | Push directo a main rechazado por el ruleset | [E2_20261215T185809Z.txt](E2_20261215T185809Z.txt) | `a280067` |  |
-| E2b | Ruleset activo en el repositorio | [E2b_20261215T185811Z.txt](E2b_20261215T185811Z.txt) | `be9a82e` |  |
+| E1 | Versiones del equipo | E1_20261215T185809Z.txt | be9a82e | |
+| E2 | Push directo rechazado | E2_20261215T185809Z.txt | a280067 | |
+| E2b | Ruleset activo | E2b_20261215T185811Z.txt | be9a82e | |
+| B3 | Pruebas de validación rechazadas | B3_rechazos.txt | 961b161 | |
+| B4 | Mapa de componentes | B4_mapa-componentes.md | 961b161 | |
+| B4 | Reglas de negocio | B4_reglas.md | 961b161 | |
+| E3 | Reserva confirmada y SMS recibido | E3_20261215T190859Z.txt | 961b161 | |
+| E5 | Hotspots, bus factor y complejidad | E5_20261215T191857Z.txt | 961b161 | |

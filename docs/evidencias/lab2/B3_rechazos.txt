@@ -1,0 +1,9 @@
+1. Especialidad desconocida
+{"detail":"Especialidad desconocida"}
+HTTP 422
+2. Telefono incorrecto
+{"detail":"Teléfono no válido"}
+HTTP 422
+3. Cita en fin de semana
+{"detail":"La consulta no abre en fin de semana"}
+HTTP 422

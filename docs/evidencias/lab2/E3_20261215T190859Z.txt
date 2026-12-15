@@ -1,0 +1,7 @@
+== EVIDENCIA E3 · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=main · commit=961b161 · hora=2026-12-15T19:08:59Z
+== QUÉ DEMUESTRA: Reserva de dermatología confirmada y SMS recibido en Mailpit
+== ORDEN: curl -fsS http://localhost:18025/api/v1/messages
+
+{"total":1,"unread":1,"count":1,"messages_count":1,"messages_unread":1,"start":0,"tags":[],"messages":[{"ID":"1ZK75zfbLPqHcO5oBR0U2p","MessageID":"21MWsq1DyB7Uz8H8JdSUQO@mailpit","Read":false,"From":{"Name":"","Address":"avisos@reservasalud.test"},"To":[{"Name":"","Address":"600111333@sms.reservasalud.test"}],"Cc":null,"Bcc":null,"ReplyTo":[],"Subject":"Cita confirmada","Created":"2026-12-15T19:08:15.301Z","Username":"","Tags":[],"Size":607,"Attachments":0,"Snippet":"ReservaSalud: cita de dermatologia el 16/12/2026 a las 10:00 con Dr. Pablo Santos. Ref. 1"}]}
+
+== CÓDIGO DE SALIDA: 0

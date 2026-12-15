@@ -1,0 +1,45 @@
+== EVIDENCIA E7a · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=fix/inyeccion-sql · commit=c53a370 · hora=2026-12-15T20:25:43Z
+== QUÉ DEMUESTRA: Prueba de regresion SQL antes de corregir
+== ORDEN: .venv/bin/pytest tests/caracterizacion/test_seguridad.py -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/mateo/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/mateo/reservasalud
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1, cov-7.1.0, anyio-4.16.0
+collecting ... collected 1 item
+
+tests/caracterizacion/test_seguridad.py::test_historial_no_interpreta_telefono_como_sql FAILED [100%]
+
+=================================== FAILURES ===================================
+________________ test_historial_no_interpreta_telefono_como_sql ________________
+
+cliente = <starlette.testclient.TestClient object at 0x7524605880b0>
+
+    def test_historial_no_interpreta_telefono_como_sql(cliente):
+        r = cliente.post("/citas", json=solicitud(telefono="600111222"))
+        assert r.status_code == 201
+    
+        entrada = quote("x' OR '1'='1", safe="")
+        r = cliente.get(f"/pacientes/{entrada}/citas")
+    
+        assert r.status_code == 200
+>       assert r.json() == []
+E       AssertionError: assert [{'id': 1, 'p...:00:00', ...}] == []
+E         
+E         Left contains one more item: {'id': 1, 'profesional': 'Dr. Pablo Santos', 'especialidad': 'dermatologia', 'inicio': '2026-12-22T10:00:00', ...}
+E         
+E         Full diff: (-: missing in left side, +: extra in left side)
+E         - []
+E         + [
+E         +     {...
+E         
+E         ...Full output truncated, use '-vv' to show
+
+tests/caracterizacion/test_seguridad.py:16: AssertionError
+=========================== short test summary info ============================
+FAILED tests/caracterizacion/test_seguridad.py::test_historial_no_interpreta_telefono_como_sql
+============================== 1 failed in 0.53s ===============================
+
+== CÓDIGO DE SALIDA: 1

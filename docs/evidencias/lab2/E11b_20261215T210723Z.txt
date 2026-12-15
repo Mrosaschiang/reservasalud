@@ -1,0 +1,29 @@
+== EVIDENCIA E11b · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=build/import-linter · commit=e13458f · hora=2026-12-15T21:07:23Z
+== QUÉ DEMUESTRA: Tres contratos de arquitectura cumplidos
+== ORDEN: lint-imports
+
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 25 files, 33 dependencies.
+-----------------------------------
+
+Capas de arquitectura hexagonal KEPT
+Dominio independiente de infraestructura KEPT
+Casos de uso independientes de tecnologia KEPT
+
+Contracts: 3 kept, 0 broken.
+
+== CÓDIGO DE SALIDA: 0

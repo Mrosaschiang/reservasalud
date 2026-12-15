@@ -17,3 +17,5 @@
 | E9 | Refactorizacion completada y caracterizacion en verde | [E9_20261215T205854Z.txt](E9_20261215T205854Z.txt) | `04436d4` |  |
 | E10a | Medicion de cinco ejecuciones de cada suite | [E10a_20261215T210435Z.txt](E10a_20261215T210435Z.txt) | `33b34fb` |  |
 | E10b | Pruebas unitarias sin contenedores de ReservaSalud | [E10b_20261215T210503Z.txt](E10b_20261215T210503Z.txt) | `33b34fb` |  |
+| E11a | Prueba de fuego de los contratos de arquitectura | [E11a_20261215T210723Z.txt](E11a_20261215T210723Z.txt) | `e13458f` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T210723Z.txt](E11b_20261215T210723Z.txt) | `e13458f` |  |

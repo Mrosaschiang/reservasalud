@@ -1,0 +1,63 @@
+== EVIDENCIA E11a · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=build/import-linter · commit=e13458f · hora=2026-12-15T21:07:23Z
+== QUÉ DEMUESTRA: Prueba de fuego de los contratos de arquitectura
+== ORDEN: lint-imports
+
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 25 files, 35 dependencies.
+-----------------------------------
+
+Capas de arquitectura hexagonal KEPT
+Dominio independiente de infraestructura BROKEN
+Casos de uso independientes de tecnologia BROKEN
+
+Contracts: 1 kept, 2 broken.
+
+
+----------------
+Broken contracts
+----------------
+
+Dominio independiente de infraestructura
+----------------------------------------
+
+citas_api.dominio is not allowed to import smtplib:
+
+-   citas_api.dominio.modelos -> smtplib (l.5)
+
+
+citas_api.dominio is not allowed to import sqlalchemy:
+
+-   citas_api.dominio.modelos -> sqlalchemy (l.6)
+
+
+Casos de uso independientes de tecnologia
+-----------------------------------------
+
+citas_api.aplicacion is not allowed to import smtplib:
+
+-   citas_api.aplicacion.citas -> citas_api.dominio.modelos (l.5)
+    citas_api.dominio.modelos -> smtplib (l.5)
+
+
+citas_api.aplicacion is not allowed to import sqlalchemy:
+
+-   citas_api.aplicacion.citas -> citas_api.dominio.modelos (l.5)
+    citas_api.dominio.modelos -> sqlalchemy (l.6)
+
+
+
+== CÓDIGO DE SALIDA: 1

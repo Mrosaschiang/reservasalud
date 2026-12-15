@@ -27,3 +27,4 @@
 | E14b | G3 impide fusionar sin aprobacion | [E14b_20261215T220633Z.txt](E14b_20261215T220633Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
 | E14c | Revision obligatoria activa | [E14c_20261215T220634Z.txt](E14c_20261215T220634Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
 | E4 | Recuperacion retrospectiva del historial de SonarQube Cloud | [E4_20261215T220852Z.txt](E4_20261215T220852Z.txt) | `d5331b8` |  |
+| E15 | Release v1.0.0 con notas y paquete de evidencias | [E15_20261215T221745Z.txt](E15_20261215T221745Z.txt) | `04883dd` | https://github.com/Mrosaschiang/reservasalud/releases/tag/v1.0.0 |

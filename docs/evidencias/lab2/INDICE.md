@@ -15,3 +15,5 @@
 | E7b | Regresion SQL corregida: 38 pruebas superadas | [E7b_20261215T202815Z.txt](E7b_20261215T202815Z.txt) | `fc0e127` | https://github.com/Mrosaschiang/reservasalud/pull/10 |
 | E8 | Revision estructural mediante IA | [E8_revision-ia.md](E8_revision-ia.md) | `7439ee8` | |
 | E9 | Refactorizacion completada y caracterizacion en verde | [E9_20261215T205854Z.txt](E9_20261215T205854Z.txt) | `04436d4` |  |
+| E10a | Medicion de cinco ejecuciones de cada suite | [E10a_20261215T210435Z.txt](E10a_20261215T210435Z.txt) | `33b34fb` |  |
+| E10b | Pruebas unitarias sin contenedores de ReservaSalud | [E10b_20261215T210503Z.txt](E10b_20261215T210503Z.txt) | `33b34fb` |  |

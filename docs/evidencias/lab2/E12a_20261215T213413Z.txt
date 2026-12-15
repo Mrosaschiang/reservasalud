@@ -1,0 +1,40 @@
+== EVIDENCIA E12a · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=2a69dd7 · hora=2026-12-15T21:34:13Z
+== QUÉ DEMUESTRA: G0 bloquea un token ficticio
+== ORDEN: git commit -m test: prueba negativa G0
+
+[WARNING] Unstaged files detected.
+[INFO] Stashing unstaged files to /home/mateo/.cache/pre-commit/patch1797370453-16327.
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Passed
+ruff format..............................................................Passed
+Detect hardcoded secrets.................................................Failed
+- hook id: gitleaks
+- exit code: 1
+
+○
+    │╲
+    │ ○
+    ○ ░
+    ░    gitleaks
+
+Finding:     SMS_API_TOKEN = "[1;3;mREDACTED[0m
+Secret:      [1;3;mREDACTED[0m
+RuleID:      github-pat
+Entropy:     4.734184
+File:        src/citas_api/token_prueba.py
+Line:        1
+Fingerprint: src/citas_api/token_prueba.py:github-pat:1
+
+[90m10:34PM[0m [32mINF[0m [1m0 commits scanned.[0m
+[90m10:34PM[0m [32mINF[0m [1mscanned ~59 bytes (59 bytes) in 56.4ms[0m
+[90m10:34PM[0m [33mWRN[0m [1mleaks found: 1[0m
+
+Contratos de arquitectura (import-linter)................................Passed
+[INFO] Restored changes from /home/mateo/.cache/pre-commit/patch1797370453-16327.
+
+== CÓDIGO DE SALIDA: 1

@@ -20,3 +20,10 @@
 | E11a | Prueba de fuego de los contratos de arquitectura | [E11a_20261215T210723Z.txt](E11a_20261215T210723Z.txt) | `e13458f` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T210723Z.txt](E11b_20261215T210723Z.txt) | `e13458f` |  |
 | E13a | G1 bloquea dependencias vulnerables mediante Trivy | [E13a_20261215T212616Z.txt](E13a_20261215T212616Z.txt) | `464ea23` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563 |
+| E13b | Quality Gates superados | [E13b_20261215T213412Z.txt](E13b_20261215T213412Z.txt) | `2a69dd7` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508 |
+| E12a | G0 bloquea un token ficticio | [E12a_20261215T213413Z.txt](E12a_20261215T213413Z.txt) | `2a69dd7` |  |
+| E12b | G0 bloquea un import prohibido | [E12b_20261215T213631Z.txt](E12b_20261215T213631Z.txt) | `2a69dd7` |  |
+| E14a | G1 bloquea el PR mediante Semgrep | [E14a_20261215T215336Z.txt](E14a_20261215T215336Z.txt) | `8bd3e7c` | https://github.com/Mrosaschiang/reservasalud/pull/16 |
+| E14b | G3 impide fusionar sin aprobacion | [E14b_20261215T220633Z.txt](E14b_20261215T220633Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
+| E14c | Revision obligatoria activa | [E14c_20261215T220634Z.txt](E14c_20261215T220634Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
+| E4 | Recuperacion retrospectiva del historial de SonarQube Cloud | [E4_20261215T220852Z.txt](E4_20261215T220852Z.txt) | `d5331b8` |  |

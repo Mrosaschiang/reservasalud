@@ -1,0 +1,7 @@
+== EVIDENCIA E14c · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=ad60e87 · hora=2026-12-15T22:06:34Z
+== QUÉ DEMUESTRA: Revision obligatoria activa
+== ORDEN: gh pr view 18 --json state,reviewDecision,mergeStateStatus
+
+{"mergeStateStatus":"BLOCKED","reviewDecision":"REVIEW_REQUIRED","state":"OPEN"}
+
+== CÓDIGO DE SALIDA: 0

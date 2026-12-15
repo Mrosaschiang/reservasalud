@@ -150,7 +150,7 @@ Cada gate dispone de criterio, umbral, acción, responsable y evidencia.
 | G6 | Cumplimiento de SLO, observabilidad y resiliencia. | Planificado para Lab 5 | Equipo | Métricas, alertas y pruebas de resiliencia |
 
 Estado:
-- G0 a G3: en implantación durante el Lab 2.
+- G0 a G3: implantado durante el Lab 2.
 - G4 a G6: planificados para los siguientes laboratorios.
 
 Los umbrales detallados de G4, G5 y G6 se concretarán cuando se implementen sus respectivos controles.
@@ -208,20 +208,22 @@ Se estudiarán disponibilidad, recuperación ante fallos, tolerancia a errores y
 
 ### Línea base del diagnóstico
 
-| Métrica | Valor inicial | Objetivo v1.0.0 |
-|---|---:|---|
-| Líneas de código | 431 | Medir |
-| Deuda técnica | 36 min | Medir |
-| Ratio de deuda | 0,3 % | ≤ 0,3 % |
-| Duplicación | 0 % | 0 % |
-| Complejidad máxima V(G) | 13 | ≤ 10 en funciones refactorizadas |
-| Security issues | 7 | 0 abiertas |
-| Reliability issues | 18 | Medir |
-| Maintainability issues | 0 | 0 |
-| Cobertura | No disponible inicialmente | Medir |
-| Dependency risks | 11 | 0 vulnerabilidades altas/críticas corregibles |
+| Métrica | Valor inicial | Objetivo v1.0.0 | Resultado v1.0.0 |
+|---|---:|---|---|
+| Líneas de código | 431 | Medir | 415 |
+| Deuda técnica | 36 min | Medir | 0 min |
+| Ratio de deuda | 0,3 % | ≤ 0,3 % | 0 % |
+| Duplicación | 0 % | 0 % | 0 % |
+| Complejidad máxima V(G) | 13 | ≤ 10 en funciones refactorizadas | 8 |
+| Vulnerabilidades de seguridad | 7 | 0 abiertas | 0 detectadas por SonarQube |
+| Reliability issues | 18 | Medir | Pendiente de medición |
+| Maintainability issues | 0 | 0 | Pendiente de medición |
+| Cobertura | No disponible inicialmente | Medir | Pendiente de medición |
+| Dependency risks | 11 | 0 vulnerabilidades altas/críticas corregibles | 0 bloqueantes según Trivy |
+| Pruebas automatizadas | 1 | Ampliar | 50 superadas |
+| Contratos de arquitectura | 0 | Cumplimiento total | 3 de 3 |
 
-### Diagnóstico del historial
+### Diagnótico del historial
 
 | Archivo | Cambios | Suma V(G) | Hotspot |
 |---|---:|---:|---:|

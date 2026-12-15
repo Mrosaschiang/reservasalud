@@ -1,0 +1,11 @@
+== EVIDENCIA E14a · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=8bd3e7c · hora=2026-12-15T21:53:36Z
+== QUÉ DEMUESTRA: G1 bloquea el PR mediante Semgrep
+== ORDEN: gh pr checks 16
+
+G1 · SAST (Semgrep)	fail	26s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49654914549/job/152937502291	
+G1 · Build, estilo, arquitectura y pruebas	pass	45s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49654914549/job/152937502348	
+G1 · SCA (Trivy)	pass	32s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49654914549/job/152937501917	
+G2 · SonarQube Cloud (Sonar way)	pass	1m3s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49654914549/job/152938065782	
+SonarCloud Code Analysis	pass	45s	https://sonarcloud.io/dashboard?id=Mrosaschiang_reservasalud&pullRequest=16	
+
+== CÓDIGO DE SALIDA: 1

@@ -23,3 +23,4 @@
 | E13b | Quality Gates superados | [E13b_20261215T213412Z.txt](E13b_20261215T213412Z.txt) | `2a69dd7` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508 |
 | E12a | G0 bloquea un token ficticio | [E12a_20261215T213413Z.txt](E12a_20261215T213413Z.txt) | `2a69dd7` |  |
 | E12b | G0 bloquea un import prohibido | [E12b_20261215T213631Z.txt](E12b_20261215T213631Z.txt) | `2a69dd7` |  |
+| E14a | G1 bloquea el PR mediante Semgrep | [E14a_20261215T215336Z.txt](E14a_20261215T215336Z.txt) | `8bd3e7c` | https://github.com/Mrosaschiang/reservasalud/pull/16 |

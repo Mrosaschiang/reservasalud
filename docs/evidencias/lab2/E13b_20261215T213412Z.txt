@@ -1,0 +1,11 @@
+== EVIDENCIA E13b · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=2a69dd7 · hora=2026-12-15T21:34:12Z
+== QUÉ DEMUESTRA: Quality Gates superados
+== ORDEN: gh pr checks 15
+
+G1 · Build, estilo, arquitectura y pruebas	pass	35s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508/job/152928277009	
+G1 · SAST (Semgrep)	pass	25s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508/job/152928277697	
+G1 · SCA (Trivy)	pass	15s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508/job/152928277597	
+G2 · SonarQube Cloud (Sonar way)	pass	1m11s	https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508/job/152928718686	
+SonarCloud Code Analysis	pass	45s	https://sonarcloud.io/dashboard?id=Mrosaschiang_reservasalud&pullRequest=15	
+
+== CÓDIGO DE SALIDA: 0

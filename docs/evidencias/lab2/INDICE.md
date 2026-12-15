@@ -20,3 +20,6 @@
 | E11a | Prueba de fuego de los contratos de arquitectura | [E11a_20261215T210723Z.txt](E11a_20261215T210723Z.txt) | `e13458f` |  |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261215T210723Z.txt](E11b_20261215T210723Z.txt) | `e13458f` |  |
 | E13a | G1 bloquea dependencias vulnerables mediante Trivy | [E13a_20261215T212616Z.txt](E13a_20261215T212616Z.txt) | `464ea23` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49650840563 |
+| E13b | Quality Gates superados | [E13b_20261215T213412Z.txt](E13b_20261215T213412Z.txt) | `2a69dd7` | https://github.com/Mrosaschiang/reservasalud/actions/runs/49652348508 |
+| E12a | G0 bloquea un token ficticio | [E12a_20261215T213413Z.txt](E12a_20261215T213413Z.txt) | `2a69dd7` |  |
+| E12b | G0 bloquea un import prohibido | [E12b_20261215T213631Z.txt](E12b_20261215T213631Z.txt) | `2a69dd7` |  |

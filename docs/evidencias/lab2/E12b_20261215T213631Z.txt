@@ -1,0 +1,66 @@
+== EVIDENCIA E12b · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=2a69dd7 · hora=2026-12-15T21:36:31Z
+== QUÉ DEMUESTRA: G0 bloquea un import prohibido
+== ORDEN: git commit -m test: import prohibido
+
+[WARNING] Unstaged files detected.
+[INFO] Stashing unstaged files to /home/mateo/.cache/pre-commit/patch1797370591-16518.
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Passed
+ruff format..............................................................Passed
+Detect hardcoded secrets.................................................Passed
+Contratos de arquitectura (import-linter)................................Failed
+- hook id: import-linter
+- exit code: 1
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 25 files, 34 dependencies.
+-----------------------------------
+
+Capas de arquitectura hexagonal KEPT
+Dominio independiente de infraestructura BROKEN
+Casos de uso independientes de tecnologia BROKEN
+
+Contracts: 1 kept, 2 broken.
+
+
+----------------
+Broken contracts
+----------------
+
+Dominio independiente de infraestructura
+----------------------------------------
+
+citas_api.dominio is not allowed to import sqlalchemy:
+
+-   citas_api.dominio.modelos -> sqlalchemy (l.8)
+
+
+Casos de uso independientes de tecnologia
+-----------------------------------------
+
+citas_api.aplicacion is not allowed to import sqlalchemy:
+
+-   citas_api.aplicacion.citas -> citas_api.dominio.modelos (l.5)
+    citas_api.dominio.modelos -> sqlalchemy (l.8)
+
+[INFO] Restored changes from /home/mateo/.cache/pre-commit/patch1797370591-16518.
+
+== CÓDIGO DE SALIDA: 1

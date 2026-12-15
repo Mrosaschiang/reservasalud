@@ -1,0 +1,9 @@
+== EVIDENCIA E14b · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=docs/evidencias-finales · commit=ad60e87 · hora=2026-12-15T22:06:33Z
+== QUÉ DEMUESTRA: G3 impide fusionar sin aprobacion
+== ORDEN: gh pr merge 18 --squash
+
+X Pull request #18 is not mergeable: the base branch policy prohibits the merge.
+To have the pull request merged after all the requirements have been met, add the `--auto` flag.
+To use administrator privileges to immediately merge the pull request, add the `--admin` flag.
+
+== CÓDIGO DE SALIDA: 1

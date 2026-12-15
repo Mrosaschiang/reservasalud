@@ -24,3 +24,5 @@
 | E12a | G0 bloquea un token ficticio | [E12a_20261215T213413Z.txt](E12a_20261215T213413Z.txt) | `2a69dd7` |  |
 | E12b | G0 bloquea un import prohibido | [E12b_20261215T213631Z.txt](E12b_20261215T213631Z.txt) | `2a69dd7` |  |
 | E14a | G1 bloquea el PR mediante Semgrep | [E14a_20261215T215336Z.txt](E14a_20261215T215336Z.txt) | `8bd3e7c` | https://github.com/Mrosaschiang/reservasalud/pull/16 |
+| E14b | G3 impide fusionar sin aprobacion | [E14b_20261215T220633Z.txt](E14b_20261215T220633Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |
+| E14c | Revision obligatoria activa | [E14c_20261215T220634Z.txt](E14c_20261215T220634Z.txt) | `ad60e87` | https://github.com/Mrosaschiang/reservasalud/pull/18 |

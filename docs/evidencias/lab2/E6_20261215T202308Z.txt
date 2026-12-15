@@ -1,0 +1,54 @@
+== EVIDENCIA E6 · alumno=E056 · repo=Mrosaschiang/reservasalud · rama=test/caracterizacion-lab2 · commit=58753c5 · hora=2026-12-15T20:23:08Z
+== QUÉ DEMUESTRA: 37 pruebas de caracterizacion superadas
+== ORDEN: .venv/bin/pytest -m caracterizacion -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/mateo/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/mateo/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.15.1, cov-7.1.0, anyio-4.16.0
+collecting ... collected 37 items
+
+tests/caracterizacion/test_citas.py::test_duracion[cardiologia-45-Dra. Luc\xeda Ferrer] PASSED [  2%]
+tests/caracterizacion/test_citas.py::test_duracion[dermatologia-30-Dr. Pablo Santos] PASSED [  5%]
+tests/caracterizacion/test_citas.py::test_duracion[medicina_general-30-Dr. Javier Ortega] PASSED [  8%]
+tests/caracterizacion/test_citas.py::test_validaciones[especialidad-neurologia-Especialidad desconocida] PASSED [ 10%]
+tests/caracterizacion/test_citas.py::test_validaciones[especialidad--Especialidad desconocida] PASSED [ 13%]
+tests/caracterizacion/test_citas.py::test_validaciones[paciente--Faltan datos del paciente] PASSED [ 16%]
+tests/caracterizacion/test_citas.py::test_validaciones[telefono--Faltan datos del paciente] PASSED [ 18%]
+tests/caracterizacion/test_citas.py::test_validaciones[telefono-123-Tel\xe9fono no v\xe1lido] PASSED [ 21%]
+tests/caracterizacion/test_citas.py::test_validaciones[telefono-abcdefghij-Tel\xe9fono no v\xe1lido] PASSED [ 24%]
+tests/caracterizacion/test_citas.py::test_validaciones[telefono-12345678-Tel\xe9fono no v\xe1lido] PASSED [ 27%]
+tests/caracterizacion/test_citas.py::test_validaciones[telefono-600abc123-Tel\xe9fono no v\xe1lido] PASSED [ 29%]
+tests/caracterizacion/test_citas.py::test_validaciones[inicio--Fecha no v\xe1lida] PASSED [ 32%]
+tests/caracterizacion/test_citas.py::test_validaciones[inicio-incorrecta-Fecha no v\xe1lida] PASSED [ 35%]
+tests/caracterizacion/test_citas.py::test_horario_invalido[7-45-0-Fuera del horario de consulta] PASSED [ 37%]
+tests/caracterizacion/test_citas.py::test_horario_invalido[19-45-0-Fuera del horario de consulta] PASSED [ 40%]
+tests/caracterizacion/test_citas.py::test_horario_invalido[10-7-0-Las citas empiezan cada 15 minutos] PASSED [ 43%]
+tests/caracterizacion/test_citas.py::test_horario_invalido[10-0-1-Las citas empiezan cada 15 minutos] PASSED [ 45%]
+tests/caracterizacion/test_citas.py::test_horario_valido[8-0] PASSED     [ 48%]
+tests/caracterizacion/test_citas.py::test_horario_valido[10-15] PASSED   [ 51%]
+tests/caracterizacion/test_citas.py::test_horario_valido[10-30] PASSED   [ 54%]
+tests/caracterizacion/test_citas.py::test_horario_valido[19-30] PASSED   [ 56%]
+tests/caracterizacion/test_citas.py::test_fin_de_semana[5] PASSED        [ 59%]
+tests/caracterizacion/test_citas.py::test_fin_de_semana[6] PASSED        [ 62%]
+tests/caracterizacion/test_citas.py::test_fecha_pasada PASSED            [ 64%]
+tests/caracterizacion/test_citas.py::test_asignacion_y_agotamiento PASSED [ 67%]
+tests/caracterizacion/test_citas.py::test_solapamiento_comportamiento_heredado PASSED [ 70%]
+tests/caracterizacion/test_citas.py::test_historial_vacio PASSED         [ 72%]
+tests/caracterizacion/test_citas.py::test_historial_separado PASSED      [ 75%]
+tests/caracterizacion/test_citas.py::test_historial_ordenado PASSED      [ 78%]
+tests/caracterizacion/test_citas.py::test_normalizacion_telefono PASSED  [ 81%]
+tests/caracterizacion/test_citas.py::test_cancelar_inexistente PASSED    [ 83%]
+tests/caracterizacion/test_citas.py::test_cancelar_correctamente PASSED  [ 86%]
+tests/caracterizacion/test_citas.py::test_cancelar_dos_veces PASSED      [ 89%]
+tests/caracterizacion/test_citas.py::test_cancelar_restricciones[-12-La cita ya ha pasado] PASSED [ 91%]
+tests/caracterizacion/test_citas.py::test_cancelar_restricciones[12-Solo se puede cancelar con 24 horas de antelaci\xf3n] PASSED [ 94%]
+tests/caracterizacion/test_citas.py::test_reutilizar_franja_cancelada PASSED [ 97%]
+tests/caracterizacion/test_ejemplo_reservar.py::test_reservar_dermatologia_asigna_primer_profesional_y_envia_sms PASSED [100%]
+
+============================== 37 passed in 4.02s ==============================
+
+== CÓDIGO DE SALIDA: 0

@@ -10,3 +10,4 @@
 | B4 | Reglas de negocio | B4_reglas.md | 961b161 | |
 | E3 | Reserva confirmada y SMS recibido | E3_20261215T190859Z.txt | 961b161 | |
 | E5 | Hotspots, bus factor y complejidad | E5_20261215T191857Z.txt | 961b161 | |
+| E6 | 37 pruebas de caracterizacion superadas | [E6_20261215T202308Z.txt](E6_20261215T202308Z.txt) | `58753c5` |  |
